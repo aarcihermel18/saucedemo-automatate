@@ -1,0 +1,2 @@
+Module,Test Case Number,Description,Test Data,Test Steps,Expected Result,Actual Result,Remarks
+Login,TC001,Valid login,"standard_user,secret_sauce","Navigate to site, enter credentials, click login",Inventory page loads,,
