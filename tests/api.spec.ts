@@ -8,7 +8,7 @@ test('GET - Validate user details', async ({ request }) => {
         'https://jsonplaceholder.typicode.com/users/1'
     );
 
-    expect(response.status()).toBe(200);
+    expect(response.status()).toBe(201);
 
     const body = await response.json();
 
